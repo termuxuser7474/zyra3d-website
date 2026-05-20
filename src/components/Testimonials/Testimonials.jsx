@@ -4,21 +4,21 @@ import './Testimonials.css';
 const Testimonials = () => {
   const reviews = [
     {
-      name: "Alex M.",
-      company: "AeroTech Solutions",
-      review: "Zyra3D delivered our drone prototypes in record time. The precision of their 3D printing and the durability of the carbon fiber parts were exactly what we needed.",
+      name: "Rahul M.",
+      company: "Custom PC Builder",
+      review: "Needed a custom mounting bracket for my new PC build because I lost the original one. Zyra3D printed a replacement perfectly and it arrived super fast. Honestly, it feels more solid than the original part!",
       rating: 5
     },
     {
-      name: "Sarah K.",
-      company: "Innovate IoT",
-      review: "The custom Arduino enclosures they designed for us look incredibly premium. The sleek matte black finish with subtle branding elevated our product's feel.",
+      name: "Kabir",
+      company: "College Student",
+      review: "Wanted to make a custom controller stand for my desk but didn't have a 3D printer. The print quality was way better than I expected for the price. Super happy with how it turned out!",
       rating: 5
     },
     {
-      name: "David R.",
-      company: "Robotics Inc.",
-      review: "Their mechanical gear assemblies are top-notch. Finding a partner who understands both CAD design and manufacturing tolerances is rare.",
+      name: "Sam T.",
+      company: "RC Hobbyist",
+      review: "I broke a tiny plastic gear on my RC car that you can't buy separately anywhere. They managed to model and print a replacement for me. It fits perfectly and works like a charm. Total lifesavers!",
       rating: 5
     }
   ];
