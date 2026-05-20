@@ -98,7 +98,28 @@
 }
 
 @media (max-width: 768px) {
+  .footer {
+    padding: 60px 5% 0;
+  }
   .footer-links {
     gap: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 40px 5% 0;
+  }
+  .footer-container {
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-direction: column;
+  }
+  .footer-links {
+    gap: 30px;
+    flex-direction: column;
+  }
+  .link-group h3 {
+    margin-bottom: 12px;
   }
 }

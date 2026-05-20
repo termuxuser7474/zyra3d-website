@@ -69,6 +69,7 @@
     flex-direction: column;
     align-items: center;
     gap: 40px;
+    padding: 20px 0;
   }
   
   .process-step {
@@ -85,5 +86,27 @@
     width: 2px;
     height: 40px;
     background: linear-gradient(180deg, var(--accent-neon) 0%, transparent 100%);
+  }
+}
+
+@media (max-width: 480px) {
+  .process-timeline {
+    gap: 24px;
+  }
+  .step-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 16px;
+  }
+  .step-title {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+  }
+  .step-desc {
+    font-size: 0.9rem;
+  }
+  .step-connector {
+    bottom: -12px;
+    height: 24px;
   }
 }

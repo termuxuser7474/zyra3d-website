@@ -117,3 +117,16 @@
     display: block;
   }
 }
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 16px 5%;
+  }
+  .navbar-logo {
+    font-size: 1.4rem;
+  }
+  .logo-icon {
+    width: 24px;
+    height: 24px;
+  }
+}

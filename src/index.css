@@ -129,11 +129,42 @@ a {
   font-size: 1.1rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 992px) {
   .section {
     padding: 80px 5%;
+    min-height: auto;
+  }
+  .section-title {
+    font-size: 2.5rem;
+  }
+  .section-subtitle {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 60px 5%;
   }
   .section-title {
     font-size: 2.2rem;
+  }
+  .section-subtitle {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 50px 5%;
+  }
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 16px;
+  }
+  .btn {
+    padding: 10px 24px;
+    font-size: 0.95rem;
   }
 }

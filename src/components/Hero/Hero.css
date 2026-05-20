@@ -123,9 +123,31 @@
 }
 
 @media (max-width: 768px) {
+  .hero {
+    min-height: 500px;
+  }
+  .hero-title {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+  }
+  .hero-description {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    padding: 0 10px;
+  }
   .hero-buttons {
     flex-direction: column;
     width: 100%;
     max-width: 300px;
+    gap: 12px;
+  }
+  .hero-glow {
+    width: 400px;
+    height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 450px;
   }
 }

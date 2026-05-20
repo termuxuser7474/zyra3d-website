@@ -11,26 +11,18 @@ import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
 
 function App() {
-  const [isLoading, setIsLoading] = useState(true);
-
   return (
-    <>
-      {isLoading ? (
-        <Loading onComplete={() => setIsLoading(false)} />
-      ) : (
-        <div className="app-container fade-in">
-          <Navbar />
-          <Hero />
-          <Services />
-          <About />
-          <Process />
-          <Portfolio />
-          <Testimonials />
-          <Contact />
-          <Footer />
-        </div>
-      )}
-    </>
+    <div className="app-container fade-in">
+      <Navbar />
+      <Hero />
+      <Services />
+      <About />
+      <Process />
+      <Portfolio />
+      <Testimonials />
+      <Contact />
+      <Footer />
+    </div>
   );
 }
 

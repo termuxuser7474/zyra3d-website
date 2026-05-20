@@ -84,5 +84,23 @@
   }
   .portfolio-grid {
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .portfolio-overlay {
+    padding: 20px;
+  }
+  .portfolio-title {
+    font-size: 1.25rem;
+  }
+  .portfolio-category {
+    font-size: 0.8rem;
+    margin-bottom: 6px;
   }
 }
