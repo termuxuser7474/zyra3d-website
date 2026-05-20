@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Mail, MapPin } from 'lucide-react';
-import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
+import { FaInstagram } from 'react-icons/fa';
 import './Contact.css';
 
 const Contact = () => {
@@ -73,8 +73,8 @@ const Contact = () => {
           </div>
 
           <div className="contact-actions">
-            <a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer" className="action-btn whatsapp-btn">
-              <FaWhatsapp size={20} /> WhatsApp Us
+            <a href="https://ig.me/m/zyra3d_solutions" target="_blank" rel="noopener noreferrer" className="action-btn insta-btn">
+              <FaInstagram size={20} /> Direct Message
             </a>
             <a href="https://forms.gle/24HkRSqHTGNLMDG36" target="_blank" rel="noopener noreferrer" className="action-btn form-btn neon-border">
               Place an Order
